@@ -1,0 +1,7 @@
+## Interface: 11200
+## Title: Transmute Timer
+## Notes: 10-minute timer + screen flash for elemental transmutes
+## Author: You
+## Version: 1.0
+## SavedVariablesPerCharacter: TransmuteTimerDB
+TransmuteTimer.lua
